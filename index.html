@@ -9,17 +9,34 @@
       content="Lucy's personal portfolio showcasing frontend development, data analytics and automation."
     />
 
-    <title>Lucy Ruiru Mwichigi| Frontend Developer</title>
+    <title>Lucy Ruiru Mwichigi | Frontend Developer</title>
 
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
 
   <body>
-    <!-- Navigation Bar -->
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
     <header>
       <nav class="navbar">
-        <a href="#" class="logo">Lucy Ruiru Mwichigi<span>.</span></a>
-
+        <a href="#home" class="logo"> Lucy Ruiru Mwichigi<span>.</span> </a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
@@ -32,15 +49,20 @@
       </nav>
     </header>
 
-    <!-- Hero Section -->
     <main>
+      <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
       <section class="hero" id="home">
         <div class="hero-content">
           <p class="intro">HELLO, I'M</p>
 
           <h1>Lucy Ruiru Mwichigi</h1>
 
-          <h2>Frontend Developer | Data Analytics | Automation</h2>
+          <h2 class="typing-title">
+            <span id="typing-text"></span><span class="typing-cursor">|</span>
+          </h2>
 
           <p class="hero-description">
             I build responsive and user-friendly web experiences, explore
@@ -59,8 +81,474 @@
           <img src="IMAGE.jpg" alt="Portrait of Lucy" />
         </div>
       </section>
-    </main>
 
+      <!-- =====================================
+             ABOUT SECTION
+        ====================================== -->
+
+      <section class="about" id="about">
+        <div class="about-container">
+          <div class="about-content">
+            <p class="section-label">GET TO KNOW ME</p>
+
+            <h2>About <span>Me</span></h2>
+
+            <p>
+              I am a Mathematics and Computer Science graduate with a passion
+              for building digital solutions that combine technology, creativity
+              and problem-solving.
+            </p>
+
+            <p>
+              My interests span frontend development, data analytics and
+              workflow automation. I enjoy creating responsive web experiences,
+              exploring meaningful insights from data and improving processes
+              through technology.
+            </p>
+
+            <p>
+              I am continuously learning, experimenting with new technologies
+              and building practical projects that solve real-world problems.
+            </p>
+
+            <a href="#contact" class="primary-button"> Let's Connect </a>
+          </div>
+
+          <div class="about-details">
+            <div class="detail-card">
+              <h3>01</h3>
+              <h4>Frontend Development</h4>
+              <p>Building responsive and user-friendly websites.</p>
+            </div>
+
+            <div class="detail-card">
+              <h3>02</h3>
+              <h4>Data Analytics</h4>
+              <p>Transforming data into meaningful insights.</p>
+            </div>
+
+            <div class="detail-card">
+              <h3>03</h3>
+              <h4>Automation</h4>
+              <p>Creating smarter and more efficient workflows.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             SKILLS SECTION
+        ====================================== -->
+
+      <section class="skills" id="skills">
+        <div class="skills-container">
+          <div class="section-heading">
+            <p class="section-label">WHAT I WORK WITH</p>
+
+            <h2>My <span>Skills</span></h2>
+
+            <p>
+              Technologies and tools I use to build digital experiences, analyze
+              data and create efficient workflows.
+            </p>
+          </div>
+
+          <!-- FRONTEND DEVELOPMENT -->
+
+          <div class="skill-category">
+            <h3>Frontend Development</h3>
+
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-icon html-icon">
+                  <i class="fa-brands fa-html5"></i>
+                </div>
+
+                <h4>HTML5</h4>
+
+                <p>Building structured and accessible web pages.</p>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-icon css-icon">
+                  <i class="fa-brands fa-css3-alt"></i>
+                </div>
+
+                <h4>CSS3</h4>
+
+                <p>Creating beautiful and responsive website designs.</p>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-icon js-icon">
+                  <i class="fa-brands fa-js"></i>
+                </div>
+
+                <h4>JavaScript</h4>
+
+                <p>Adding interactivity and dynamic functionality.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- VERSION CONTROL -->
+
+          <div class="skill-category">
+            <h3>Version Control</h3>
+
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-icon git-icon">
+                  <i class="fa-brands fa-git-alt"></i>
+                </div>
+
+                <h4>Git</h4>
+
+                <p>Managing code versions and tracking changes.</p>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-icon github-icon">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+
+                <h4>GitHub</h4>
+
+                <p>Hosting projects and collaborating on code.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- DATA AND AUTOMATION -->
+
+          <div class="skill-category">
+            <h3>Data & Automation</h3>
+
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-icon data-icon">
+                  <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <h4>Data Analytics</h4>
+
+                <p>Transforming data into meaningful insights.</p>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-icon automation-icon">
+                  <i class="fa-solid fa-gears"></i>
+                </div>
+
+                <h4>Automation</h4>
+
+                <p>Streamlining repetitive tasks and improving workflows.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS AND CONTACT SECTIONS WILL BE ADDED NEXT -->
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="projects-section">
+        <div class="section-heading">
+          <h2>My Projects</h2>
+          <p>Practical solutions built using data and technology.</p>
+        </div>
+
+        <div class="projects-container">
+          <div class="project-card">
+            <div class="project-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+
+            <h3>School Feeding Operations Dashboard</h3>
+
+            <p class="project-tools">
+              Microsoft Excel | Data Analysis | Dashboard Reporting
+            </p>
+            <div class="project-image">
+              <a
+                href="school dashboard.png"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="school dashboard.png"
+                  alt="School Feeding Operations Excel Dashboard"
+                />
+              </a>
+
+              <!-- MACHO MACHO WEBSITE PROJECT -->
+
+              <div class="project-card">
+                <div class="project-icon">
+                  <i class="fa-solid fa-store"></i>
+                </div>
+
+                <h3>Macho Macho E-Commerce Website</h3>
+
+                <p class="project-tools">
+                  HTML | CSS | JavaScript | GitHub Pages
+                </p>
+
+                <p>
+                  Designed and developed a responsive business website for Macho
+                  Macho, a Kenyan handmade accessories brand. The website
+                  provides an interactive shopping experience and makes it
+                  easier for customers to explore products and place orders.
+                </p>
+
+                <h4>Key Features</h4>
+
+                <ul>
+                  <li>Responsive desktop and mobile layouts</li>
+                  <li>Product collection with retail and wholesale pricing</li>
+                  <li>WhatsApp ordering integration</li>
+                  <li>Instagram, TikTok and email links</li>
+                  <li>Custom orders and worldwide delivery information</li>
+                  <li>Interactive product image lightbox</li>
+                  <li>Scroll animations and mobile navigation</li>
+                </ul>
+
+                <h4>Skills Demonstrated</h4>
+
+                <div class="project-tags">
+                  <span>Frontend Development</span>
+                  <span>Responsive Design</span>
+                  <span>JavaScript</span>
+                  <span>UI/UX Design</span>
+                  <span>Git & GitHub</span>
+                </div>
+
+                <div class="project-links">
+                  <a
+                    href="https://lucyruiru.github.io/macho-macho-website/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-solid fa-globe"></i>
+                    Live Website
+                  </a>
+
+                  <a
+                    href="https://github.com/lucyruiru/macho-macho-website"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+            <h4>Project Background</h4>
+
+            <p>
+              During my time working with Food for Education, I was involved in
+              school operations, handling student information, coordinating
+              school data and preparing reports for management.
+            </p>
+
+            <p>
+              This experience inspired me to develop a School Feeding Operations
+              Dashboard using Microsoft Excel to demonstrate how structured data
+              and automated reporting can make operational monitoring easier.
+            </p>
+
+            <h4>Key Features</h4>
+
+            <ul>
+              <li>Student enrollment and sponsorship tracking</li>
+              <li>Weekly meal participation monitoring</li>
+              <li>Insufficient balance occurrence tracking</li>
+              <li>Automated calculations using Excel formulas</li>
+              <li>Class-level summaries and visual charts</li>
+              <li>Interactive-style KPI reporting dashboard</li>
+            </ul>
+
+            <h4>Skills Demonstrated</h4>
+
+            <div class="project-tags">
+              <span>Microsoft Excel</span>
+              <span>SUMIF</span>
+              <span>Data Cleaning</span>
+              <span>Data Analysis</span>
+              <span>Data Visualization</span>
+              <span>Reporting</span>
+            </div>
+
+            <p class="project-note">
+              This is an independent portfolio demonstration project using
+              illustrative data inspired by my professional experience. It does
+              not contain actual organizational or student records.
+            </p>
+            <div class="project-links">
+              <a
+                href="Files/School_Feeding_Weekly_Dashboard.xlsx"
+                class="project-button"
+                download
+              >
+                <i class="fas fa-download"></i> Download Excel Dashboard
+              </a>
+            </div>
+
+            <!-- =====================================
+     PERSONAL FINANCE & BUDGET TRACKER
+====================================== -->
+
+            <div class="project-card">
+              <div class="project-icon">
+                <i class="fas fa-wallet"></i>
+              </div>
+
+              <h3>Personal Finance & Budget Tracker</h3>
+
+              <p class="project-tools">
+                Microsoft Excel | Financial Tracking | Formula Automation
+              </p>
+
+              <div class="project-image">
+                <a
+                  href="BUDGET PLANNER.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="BUDGET PLANNER.png"
+                    alt="Personal Finance and Monthly Budget Planner"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+
+              <h4>Project Background</h4>
+
+              <p>
+                Developed a comprehensive 12-month personal budget planner using
+                Microsoft Excel to help users organize their finances, monitor
+                spending and manage savings. The workbook provides a structured
+                approach to financial planning by allowing users to compare
+                planned budgets against actual spending and monitor their
+                monthly financial position.
+              </p>
+
+              <h4>Key Features</h4>
+
+              <ul>
+                <li>12 individual monthly budgeting worksheets</li>
+                <li>Income source tracking and monthly income summaries</li>
+                <li>Budgeted versus actual expense tracking</li>
+                <li>Automatic variance calculations</li>
+                <li>Monthly savings and debt monitoring</li>
+                <li>Automated monthly balance calculations</li>
+                <li>Structured financial summaries for decision-making</li>
+              </ul>
+
+              <h4>Skills Demonstrated</h4>
+
+              <div class="project-tags">
+                <span>Microsoft Excel</span>
+                <span>Data Management</span>
+                <span>Excel Formulas</span>
+                <span>Financial Tracking</span>
+                <span>Spreadsheet Design</span>
+                <span>Automation</span>
+              </div>
+
+              <p class="project-note">
+                This project demonstrates the use of spreadsheet formulas and
+                structured data management to simplify personal financial
+                planning. The public demonstration version will use sample
+                financial information.
+              </p>
+
+              <div class="project-links">
+                <a
+                  href="Files/Personal_Finance_Budget_Planner_Demo.xlsx"
+                  class="project-button"
+                  download
+                >
+                  <i class="fas fa-download"></i>
+                  Download Budget Planner
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS SECTION -->
+      <section id="certifications" class="projects-section">
+        <div class="section-heading">
+          <h2>My Certifications</h2>
+          <p>Professional training and continuous learning.</p>
+        </div>
+
+        <div class="project-card">
+          <img src="alx.jpeg" alt="ALX Virtual Assistance Certificate" />
+
+          <div class="project-content">
+            <h3>Virtual Assistance Skills in the Digital Age</h3>
+            <p>
+              Certificate of Achievement awarded by ALX Africa after completing
+              a 10-week programme.
+            </p>
+            <p>Completed: 16 December 2025</p>
+
+            <a href="alx.jpeg" target="_blank" rel="noopener noreferrer">
+              View Certificate
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-heading">
+          <p class="section-label">GET IN TOUCH</p>
+          <h2>Let's <span>Connect</span></h2>
+          <p>
+            I'm open to opportunities, collaborations and conversations about
+            data, technology and automation.
+          </p>
+        </div>
+
+        <div class="contact-container">
+          <!-- Email -->
+          <a href="mailto:lucyruiru1999@gmail.com" class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span>Email Me</span>
+            <p>lucyruiru1999@gmail.com</p>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/lucy-ruiru-92347a2a7?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn Profile</span>
+            <p>Connect with me professionally</p>
+          </a>
+
+          <!-- WhatsApp -->
+          <a
+            href="https://wa.me/254704322446"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp Me</span>
+            <p>+254 704 322 446</p>
+          </a>
+        </div>
+      </section>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
